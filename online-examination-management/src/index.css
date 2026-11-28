@@ -1,0 +1,121 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f5f7fb;
+  color: #212529;
+}
+
+/* Navbar */
+
+.navbar {
+  min-height: 68px;
+}
+
+.navbar-brand {
+  font-size: 21px;
+  letter-spacing: 0.3px;
+}
+
+/* Cards */
+
+.card {
+  border-radius: 12px !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* Buttons */
+
+.btn {
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 9px 18px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #315efb;
+  border-color: #315efb;
+}
+
+.btn-primary:hover {
+  background-color: #2449d8;
+  border-color: #2449d8;
+}
+
+/* Form Controls */
+
+.form-control,
+.form-select {
+  min-height: 44px;
+  border-radius: 8px;
+  border: 1px solid #dce1e8;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #315efb;
+  box-shadow: 0 0 0 0.2rem rgba(49, 94, 251, 0.12);
+}
+
+/* Tables */
+
+.table {
+  vertical-align: middle;
+}
+
+.table thead th {
+  background-color: #f1f4f9;
+  color: #495057;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 14px 10px;
+}
+
+/* Dashboard headings */
+
+h2,
+h4,
+h5 {
+  color: #212529;
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 576px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .navbar {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  .navbar-brand {
+    font-size: 17px;
+  }
+
+  .card {
+    padding: 18px !important;
+  }
+
+  h2 {
+    font-size: 23px;
+  }
+}
